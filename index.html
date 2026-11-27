@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,69 +12,199 @@
 
 <body>
 
+    <!-- Navigation -->
     <header>
-        <h2>Sanika Patil</h2>
+        <nav class="navbar">
+            <h2 class="logo">Sanika<span>.</span></h2>
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
         </nav>
     </header>
 
-    <section id="home">
-        <h1>Hello, I'm Sanika Patil</h1>
-        <h2>Aspiring Web Developer</h2>
-        <p>MCA Student | Learning Web Development</p>
+    <!-- Home Section -->
+    <section class="home" id="home">
 
-        <a href="#about" class="btn">Explore More</a>
-    </section>
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
 
-    <section id="about">
-        <h2>About Me</h2>
+            <h1>Hello, I'm <span>Sanika Patil</span></h1>
 
-        <p>
-            I am an MCA student interested in
-            Web Development and Software Development.
-            I enjoy learning new technologies
-            and building projects.
-        </p>
-    </section>
+            <h2>IT Fresher | Software Developer</h2>
 
-    <section id="skills">
-        <h2>My Skills</h2>
+            <p>
+                I am an enthusiastic IT fresher passionate about
+                software development, web technologies and
+                creating innovative digital solutions.
+            </p>
 
-        <div class="skills-list">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-            <span>Java</span>
-            <span>MySQL</span>
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
         </div>
-    </section>
 
-    <section id="projects">
-        <h2>My Projects</h2>
-
-        <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
-            <p>Created using HTML and CSS.</p>
+        <div class="home-image">
+            <div class="profile-circle">
+                <span>SP</span>
+            </div>
         </div>
+
     </section>
 
-    <section id="contact">
-        <h2>Contact Me</h2>
+    <!-- About Section -->
+    <section class="section" id="about">
 
-        <p>Let's connect and learn together!</p>
+        <h2 class="section-title">About <span>Me</span></h2>
 
-        <a href="https://github.com/sanikapatil13635-alt"
-           class="btn">My GitHub</a>
+        <div class="about-content">
+            <div>
+                <h3>Who Am I?</h3>
+
+                <p>
+                    I am an IT fresher with knowledge of Java,
+                    Python, HTML, CSS, JavaScript, SQL and
+                    Full Stack Java development.
+
+                    I have developed academic projects that
+                    helped me improve my programming,
+                    problem-solving and database skills.
+
+                    I am looking for an opportunity to begin
+                    my career in the IT industry and contribute
+                    to real-world software development projects.
+                </p>
+            </div>
+        </div>
+
     </section>
 
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>Java</h3>
+                <p>Object Oriented Programming</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Python</h3>
+                <p>Programming Fundamentals</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>HTML & CSS</h3>
+                <p>Web Page Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JavaScript</h3>
+                <p>Frontend Development</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>SQL & MySQL</h3>
+                <p>Database Management</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>JDBC</h3>
+                <p>Database Connectivity</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <div class="project-icon">01</div>
+                <h3>Luxury Feel Fashion</h3>
+                <p>
+                    A fashion shopping website where users
+                    can browse dresses, search products
+                    and explore different categories.
+                </p>
+                <p class="tech">HTML | CSS | JavaScript</p>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">02</div>
+                <h3>BattleByte</h3>
+                <p>
+                    A web-based project designed to provide
+                    an interactive and user-friendly
+                    digital experience.
+                </p>
+                <p class="tech">Web Technologies</p>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">03</div>
+                <h3>Java Database Project</h3>
+                <p>
+                    A database-based application using
+                    Java and MySQL to perform
+                    insert, update and delete operations.
+                </p>
+                <p class="tech">Java | JDBC | MySQL</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education-section" id="education">
+
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-card">
+            <h3>Information Technology</h3>
+            <p>Academic Qualification</p>
+            <p>Relevant subjects: Java, Python, DBMS, SQL and Web Development.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact-section" id="contact">
+
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <p>Let's connect and discuss opportunities!</p>
+
+        <div class="contact-details">
+            <p>Email: your-email@example.com</p>
+            <p>Location: Maharashtra, India</p>
+        </div>
+
+        <a href="mailto:your-email@example.com" class="btn">
+            Send Email
+        </a>
+
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Sanika Patil. All Rights Reserved.</p>
+        <p>© 2026 Sanika Patil | All Rights Reserved.</p>
+        <p>Designed with HTML & CSS</p>
     </footer>
 
 </body>
