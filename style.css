@@ -1,86 +1,111 @@
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-}
-
-html {
+    font-family: Arial, sans-serif;
     scroll-behavior: smooth;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f8f7ff;
-    color: #29243d;
-    line-height: 1.6;
+    background: #f5f3ff;
+    color: #333;
 }
 
 /* Header */
-
 header {
-    background-color: #ffffff;
+    background: #211b3a;
+    color: white;
     padding: 20px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    box-shadow: 0 2px 10px #ddd;
-    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 header h2 {
-    color: #6c42b8;
+    color: #c4a7ff;
 }
 
 nav a {
+    color: white;
     text-decoration: none;
-    color: #29243d;
-    margin: 10px;
-    font-weight: bold;
+    margin-left: 25px;
+    transition: 0.3s;
 }
 
 nav a:hover {
-    color: #8b5cf6;
+    color: #c4a7ff;
 }
 
 /* Home */
-
 #home {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 100px 20px;
-    background: linear-gradient(135deg, #eee7ff, #ffffff);
+    background: linear-gradient(135deg, #211b3a, #7254b8);
+    color: white;
+    padding: 30px;
 }
 
 #home h1 {
-    font-size: 42px;
-    color: #5b35a5;
+    font-size: 45px;
     margin-bottom: 15px;
+    animation: fadeIn 1.5s;
 }
 
 #home h2 {
-    color: #8b5cf6;
-    margin-bottom: 10px;
+    color: #d8c5ff;
+    margin-bottom: 15px;
 }
 
-/* Sections */
+#home p {
+    margin-bottom: 25px;
+}
 
-section {
+/* Button */
+.btn {
+    display: inline-block;
+    background: #b99aff;
+    color: #211b3a;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* Common Sections */
+section:not(#home) {
     padding: 65px 10%;
     text-align: center;
 }
 
 section h2 {
-    color: #6c42b8;
     font-size: 30px;
+    color: #493477;
     margin-bottom: 25px;
 }
 
+/* About */
 #about p {
-    max-width: 650px;
+    max-width: 700px;
     margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
 }
 
 /* Skills */
-
 .skills-list {
     display: flex;
     justify-content: center;
@@ -89,31 +114,87 @@ section h2 {
 }
 
 .skills-list span {
-    background-color: #6c42b8;
+    background: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px #00000015;
+    transition: 0.3s;
+}
+
+.skills-list span:hover {
+    background: #7254b8;
     color: white;
-    padding: 12px 25px;
-    border-radius: 25px;
+    transform: translateY(-5px);
 }
 
 /* Projects */
-
 .project-card {
     background: white;
-    padding: 30px;
     max-width: 450px;
     margin: auto;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px #ddd;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000015;
+    transition: 0.3s;
 }
 
-/* Button */
+.project-card:hover {
+    transform: translateY(-8px);
+}
 
-.btn {
-    display: inline-block;
-    background-color: #6c42b8;
+.project-card h3 {
+    color: #493477;
+    margin-bottom: 15px;
+}
+
+/* Contact */
+#contact {
+    background: #e9e1fa;
+}
+
+#contact p {
+    margin-bottom: 25px;
+}
+
+/* Footer */
+footer {
+    background: #211b3a;
     color: white;
-    text-decoration: none;
-    padding: 12px 28px;
-    margin-top: 25px;
-    border-radius: 25px;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
 }
